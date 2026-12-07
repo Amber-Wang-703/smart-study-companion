@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Study Companion</string>
+
+    <!-- Settings screen title -->
+    <string name="settings_title">Settings</string>
+
+    <!-- Section headers -->
+    <string name="section_profile">PROFILE</string>
+    <string name="section_study">STUDY</string>
+    <string name="section_display">DISPLAY</string>
+    <string name="section_language">LANGUAGE</string>
+    <string name="section_habits">HABITS</string>
+    <string name="section_data">DATA</string>
+    <string name="section_notifications">NOTIFICATIONS</string>
+    <string name="section_about">ABOUT</string>
+
+    <!-- Profile -->
+    <string name="pref_name">Name</string>
+    <string name="pref_age">Age</string>
+
+    <!-- Study -->
+    <string name="pref_pomodoro_durations">Pomodoro durations</string>
+    <string name="pref_daily_reminder">Daily study reminder</string>
+    <string name="pref_daily_reminder_sub">Remind me to study each day</string>
+
+    <!-- Display -->
+    <string name="pref_font_size">Font size</string>
+    <string name="pref_color_theme">Color theme</string>
+    <string name="pref_dark_mode">Dark mode</string>
+
+    <!-- Language -->
+    <string name="pref_language">App language</string>
+
+    <!-- Habits -->
+    <string name="pref_water_goal">Daily water goal</string>
+
+    <!-- Data -->
+    <string name="pref_export_csv">Export data (CSV)</string>
+    <string name="pref_export_csv_sub">Export all study sessions to a CSV file</string>
+    <string name="pref_clear_data">Clear study records</string>
+    <string name="pref_clear_data_sub">Permanently deletes all recorded study sessions. This cannot be undone.</string>
+
+    <!-- Notifications -->
+    <string name="pref_pomodoro_notif">Pomodoro complete</string>
+    <string name="pref_pomodoro_notif_sub">Notify when a work or break phase ends</string>
+    <string name="pref_deadline_notif">Assignment deadline reminders</string>
+    <string name="pref_deadline_notif_sub">Get notified the day before assignments are due</string>
+    <string name="pref_habit_reminder">Daily habit reminder</string>
+    <string name="pref_habit_reminder_sub">Remind me to check off habits each day</string>
+
+    <!-- About -->
+    <string name="pref_version">Version</string>
+    <string name="pref_rate_app">Rate this app</string>
+    <string name="pref_send_feedback">Send feedback</string>
+    <string name="pref_privacy_policy">Privacy Policy</string>
+    <string name="pref_terms">Terms of Service</string>
+
+    <!-- Font size options -->
+    <string name="font_small">Small</string>
+    <string name="font_medium">Medium</string>
+    <string name="font_large">Large</string>
+
+    <!-- Language display names (shown in their own language — do not translate) -->
+    <string name="lang_english">English</string>
+    <string name="lang_chinese_simplified">中文（简体）</string>
+    <string name="lang_chinese_traditional">中文（繁體）</string>
+
+    <!-- Dialog titles -->
+    <string name="dialog_language_title">App language</string>
+    <string name="dialog_font_size_title">Font size</string>
+    <string name="dialog_color_theme_title">Color theme</string>
+    <string name="action_cancel">Cancel</string>
+</resources>

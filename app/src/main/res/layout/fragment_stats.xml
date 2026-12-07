@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:padding="12dp"
+                android:src="@android:drawable/ic_menu_close_clear_cancel"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Back"
+                android:layout_marginEnd="8dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Progress"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/on_surface" />
+
+        </LinearLayout>
+
+        <!-- Summary cards -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="4dp"
+                app:cardCornerRadius="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="12dp" android:gravity="center">
+                    <TextView android:id="@+id/tvTotalCourses" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="0" android:textSize="28sp"
+                        android:textStyle="bold" android:textColor="@color/primary" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Courses" android:textSize="12sp" android:textColor="@color/on_surface_variant" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginHorizontal="4dp"
+                app:cardCornerRadius="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="12dp" android:gravity="center">
+                    <TextView android:id="@+id/tvCompleted" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="0" android:textSize="28sp"
+                        android:textStyle="bold" android:textColor="@color/primary" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Done" android:textSize="12sp" android:textColor="@color/on_surface_variant" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="4dp"
+                app:cardCornerRadius="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="12dp" android:gravity="center">
+                    <TextView android:id="@+id/tvPending" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="0" android:textSize="28sp"
+                        android:textStyle="bold" android:textColor="@color/primary" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Pending" android:textSize="12sp" android:textColor="@color/on_surface_variant" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+
+        <!-- Assignment completion -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:layout_marginBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="Assignment Completion"
+                        android:textStyle="bold" android:textSize="16sp" />
+                    <TextView android:id="@+id/tvCompletionPct" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="0%"
+                        android:textStyle="bold" android:textColor="@color/primary" />
+                </LinearLayout>
+                <ProgressBar android:id="@+id/progressAssignments"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent" android:layout_height="16dp"
+                    android:max="100" android:progress="0"
+                    android:progressDrawable="@drawable/progress_bar_drawable" />
+                <TextView android:id="@+id/tvTotalAssignments" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="0 total"
+                    android:textSize="12sp" android:textColor="@color/on_surface_variant"
+                    android:layout_marginTop="4dp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Habit completion -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:layout_marginBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="Weekly Habit Completion"
+                        android:textStyle="bold" android:textSize="16sp" />
+                    <TextView android:id="@+id/tvHabitRate" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="0%"
+                        android:textStyle="bold" android:textColor="@color/primary" />
+                </LinearLayout>
+                <ProgressBar android:id="@+id/progressHabits"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent" android:layout_height="16dp"
+                    android:max="100" android:progress="0"
+                    android:progressDrawable="@drawable/progress_bar_drawable" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Last 7 days" android:textSize="12sp"
+                    android:textColor="@color/on_surface_variant" android:layout_marginTop="4dp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Focus Score + Study Time -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Focus &amp; Study Time" android:textStyle="bold"
+                    android:textSize="16sp" android:layout_marginBottom="12dp" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                        <TextView android:id="@+id/tvFocusScore" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:text="—"
+                            android:textSize="28sp" android:textStyle="bold" android:textColor="@color/primary" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Avg Focus Score" android:textSize="12sp"
+                            android:textColor="@color/on_surface_variant" android:gravity="center" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                        <TextView android:id="@+id/tvStudyHours" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:text="0h"
+                            android:textSize="28sp" android:textStyle="bold" android:textColor="@color/primary" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Studied This Week" android:textSize="12sp"
+                            android:textColor="@color/on_surface_variant" android:gravity="center" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Study Debt -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Study Debt" android:textStyle="bold"
+                    android:textSize="16sp" android:layout_marginBottom="4dp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Weekly goal vs actual (set goals per course)"
+                    android:textSize="12sp" android:textColor="@color/on_surface_variant"
+                    android:layout_marginBottom="8dp" />
+                <LinearLayout android:id="@+id/layoutDebt"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:id="@+id/tvDebtEmpty"
+                        android:text="Set a weekly study goal in Course settings to track debt."
+                        android:textSize="13sp" android:textColor="@color/on_surface_variant" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Focus Score Trend (Line Chart) -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardFocusTrend"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:visibility="gone"
+            app:cardCornerRadius="12dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Focus Score Trend" android:textStyle="bold"
+                    android:textSize="16sp" android:layout_marginBottom="4dp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Daily average over last 30 days"
+                    android:textSize="12sp" android:textColor="@color/on_surface_variant"
+                    android:layout_marginBottom="12dp" />
+                <com.amber.studycompanion.ui.views.LineChartView
+                    android:id="@+id/lineChart"
+                    android:layout_width="match_parent"
+                    android:layout_height="250dp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Habit Streak Heatmap -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Habit Streak Calendar" android:textStyle="bold"
+                    android:textSize="16sp" android:layout_marginBottom="4dp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Last 16 weeks — darker = more habits completed"
+                    android:textSize="12sp" android:textColor="@color/on_surface_variant"
+                    android:layout_marginBottom="12dp" />
+                <com.amber.studycompanion.ui.views.HeatmapCalendarView
+                    android:id="@+id/heatmapView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Weekly Study Report (shareable) -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardWeeklyReport"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="#6200EE">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="20dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Weekly Study Report" android:textStyle="bold"
+                    android:textSize="18sp" android:textColor="#FFFFFF"
+                    android:layout_marginBottom="12dp" />
+                <TextView android:id="@+id/tvReportWeek" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:textColor="#E0E0E0"
+                    android:textSize="13sp" android:layout_marginBottom="8dp" android:text="" />
+                <TextView android:id="@+id/tvReportHours" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:textColor="#FFFFFF"
+                    android:textSize="22sp" android:textStyle="bold"
+                    android:layout_marginBottom="4dp" android:text="0h studied" />
+                <TextView android:id="@+id/tvReportAssignments" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:textColor="#E0E0E0"
+                    android:textSize="14sp" android:layout_marginBottom="4dp" android:text="" />
+                <TextView android:id="@+id/tvReportHabits" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:textColor="#E0E0E0"
+                    android:textSize="14sp" android:layout_marginBottom="4dp" android:text="" />
+                <TextView android:id="@+id/tvReportFocus" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:textColor="#E0E0E0"
+                    android:textSize="14sp" android:layout_marginBottom="4dp" android:text="" />
+                <TextView android:id="@+id/tvReportTopCourse" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:textColor="#E0E0E0"
+                    android:textSize="14sp" android:text="" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnShareReport"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="Share Weekly Report"
+            app:icon="@android:drawable/ic_menu_share" />
+
+    </LinearLayout>
+</ScrollView>

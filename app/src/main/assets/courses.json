@@ -1,0 +1,5 @@
+{
+  "DEMO 101": {"name": "Introduction to Data Analysis", "creditHours": 3, "professor": "Sample Instructor"},
+  "DEMO 202": {"name": "Software Design", "creditHours": 3, "professor": "Sample Instructor"},
+  "DEMO 303": {"name": "Applied Statistics", "creditHours": 4, "professor": "Sample Instructor"}
+}

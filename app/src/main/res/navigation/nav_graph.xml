@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.amber.studycompanion.ui.home.HomeFragment"
+        android:label="Home" />
+
+    <fragment
+        android:id="@+id/navigation_courses"
+        android:name="com.amber.studycompanion.ui.courses.CoursesFragment"
+        android:label="Courses" />
+
+    <fragment
+        android:id="@+id/navigation_assignments"
+        android:name="com.amber.studycompanion.ui.assignments.AssignmentsFragment"
+        android:label="Assignments" />
+
+    <fragment
+        android:id="@+id/navigation_habits"
+        android:name="com.amber.studycompanion.ui.habits.HabitsFragment"
+        android:label="Habits" />
+
+    <fragment
+        android:id="@+id/navigation_stats"
+        android:name="com.amber.studycompanion.ui.stats.StatsFragment"
+        android:label="My Progress" />
+
+    <fragment
+        android:id="@+id/navigation_timer"
+        android:name="com.amber.studycompanion.ui.timer.StudyTimerFragment"
+        android:label="Timer" />
+
+    <!-- Spaced Repetition review screen — navigated to from Home card -->
+    <fragment
+        android:id="@+id/navigation_review"
+        android:name="com.amber.studycompanion.ui.review.ReviewFragment"
+        android:label="Reviews" />
+
+<!-- Firebase Auth gate -->
+    <fragment
+        android:id="@+id/navigation_auth"
+        android:name="com.amber.studycompanion.ui.auth.AuthFragment"
+        android:label="Sign In">
+        <action
+            android:id="@+id/action_auth_to_groups"
+            app:destination="@id/navigation_groups"
+            app:popUpTo="@id/navigation_auth"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Study Groups list — appears in bottom nav -->
+    <fragment
+        android:id="@+id/navigation_groups"
+        android:name="com.amber.studycompanion.ui.groups.StudyGroupsFragment"
+        android:label="Groups">
+        <action
+            android:id="@+id/action_groups_to_detail"
+            app:destination="@id/navigation_group_detail" />
+    </fragment>
+
+    <!-- Group detail with leaderboard -->
+    <fragment
+        android:id="@+id/navigation_group_detail"
+        android:name="com.amber.studycompanion.ui.groups.GroupDetailFragment"
+        android:label="Group">
+        <argument
+            android:name="groupId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_settings"
+        android:name="com.amber.studycompanion.ui.settings.SettingsFragment"
+        android:label="Settings">
+        <action
+            android:id="@+id/action_settings_to_achievements"
+            app:destination="@id/navigation_achievements" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_achievements"
+        android:name="com.amber.studycompanion.ui.achievements.AchievementsFragment"
+        android:label="Achievements" />
+
+</navigation>

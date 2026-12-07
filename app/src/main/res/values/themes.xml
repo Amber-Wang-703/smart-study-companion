@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SmartStudyCompanion" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Warm terracotta primary -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/on_primary_container</item>
+
+        <!-- Warm brown secondary -->
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/secondary_container</item>
+        <item name="colorOnSecondaryContainer">#301400</item>
+
+        <!-- Tertiary (warm amber accent) -->
+        <item name="colorTertiary">#A07850</item>
+        <item name="colorOnTertiary">@color/white</item>
+        <item name="colorTertiaryContainer">#FFE0B2</item>
+        <item name="colorOnTertiaryContainer">#271900</item>
+
+        <!-- Backgrounds and surfaces — resolved from values/colors.xml (light)
+             or values-night/colors.xml (dark) automatically -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOutline">@color/outline</item>
+
+        <!-- Error -->
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/white</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/primary</item>
+
+        <!-- Font — Nunito (round, warm, friendly) -->
+        <item name="android:fontFamily">@font/nunito</item>
+        <item name="fontFamily">@font/nunito</item>
+    </style>
+
+    <!-- Ocean: cool blue — only overrides primary/secondary; backgrounds from base DayNight -->
+    <style name="Theme.SmartStudyCompanion.Ocean" parent="Theme.SmartStudyCompanion">
+        <item name="colorPrimary">#1565C0</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">#BBDEFB</item>
+        <item name="colorOnPrimaryContainer">#001D36</item>
+        <item name="colorSecondary">#0277BD</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">#B3E5FC</item>
+        <item name="colorOnSecondaryContainer">#001F28</item>
+        <item name="android:statusBarColor">#1565C0</item>
+    </style>
+
+    <!-- Forest: earthy green — only overrides primary/secondary; backgrounds from base DayNight -->
+    <style name="Theme.SmartStudyCompanion.Forest" parent="Theme.SmartStudyCompanion">
+        <item name="colorPrimary">#2E7D32</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">#C8E6C9</item>
+        <item name="colorOnPrimaryContainer">#002200</item>
+        <item name="colorSecondary">#558B2F</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">#DCEDC8</item>
+        <item name="colorOnSecondaryContainer">#1B2800</item>
+        <item name="android:statusBarColor">#2E7D32</item>
+    </style>
+
+    <!-- Lavender: soft purple — only overrides primary/secondary; backgrounds from base DayNight -->
+    <style name="Theme.SmartStudyCompanion.Lavender" parent="Theme.SmartStudyCompanion">
+        <item name="colorPrimary">#7B1FA2</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">#E1BEE7</item>
+        <item name="colorOnPrimaryContainer">#1A0030</item>
+        <item name="colorSecondary">#6A1B9A</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">#F3E5F5</item>
+        <item name="colorOnSecondaryContainer">#160020</item>
+        <item name="android:statusBarColor">#7B1FA2</item>
+    </style>
+
+    <!-- Sunset: warm orange/amber -->
+    <style name="Theme.SmartStudyCompanion.Sunset" parent="Theme.SmartStudyCompanion">
+        <item name="colorPrimary">#E65100</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">#FFE0B2</item>
+        <item name="colorOnPrimaryContainer">#1A0500</item>
+        <item name="colorSecondary">#BF360C</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">#FFCCBC</item>
+        <item name="colorOnSecondaryContainer">#1A0600</item>
+        <item name="android:statusBarColor">#E65100</item>
+    </style>
+
+    <!-- Rose: pink/coral -->
+    <style name="Theme.SmartStudyCompanion.Rose" parent="Theme.SmartStudyCompanion">
+        <item name="colorPrimary">#C2185B</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">#FCE4EC</item>
+        <item name="colorOnPrimaryContainer">#1A0010</item>
+        <item name="colorSecondary">#AD1457</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">#F8BBD0</item>
+        <item name="colorOnSecondaryContainer">#150010</item>
+        <item name="android:statusBarColor">#C2185B</item>
+    </style>
+
+    <!-- Midnight: deep navy/indigo -->
+    <style name="Theme.SmartStudyCompanion.Midnight" parent="Theme.SmartStudyCompanion">
+        <item name="colorPrimary">#1A237E</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">#C5CAE9</item>
+        <item name="colorOnPrimaryContainer">#000050</item>
+        <item name="colorSecondary">#283593</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">#E8EAF6</item>
+        <item name="colorOnSecondaryContainer">#050060</item>
+        <item name="android:statusBarColor">#1A237E</item>
+    </style>
+
+    <!-- Mint: cool teal/mint -->
+    <style name="Theme.SmartStudyCompanion.Mint" parent="Theme.SmartStudyCompanion">
+        <item name="colorPrimary">#00695C</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">#B2DFDB</item>
+        <item name="colorOnPrimaryContainer">#001F1A</item>
+        <item name="colorSecondary">#00796B</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">#E0F2F1</item>
+        <item name="colorOnSecondaryContainer">#001A15</item>
+        <item name="android:statusBarColor">#00695C</item>
+    </style>
+
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark grey backgrounds -->
+    <color name="background">#1C1C1E</color>
+    <color name="surface">#2C2C2E</color>
+    <color name="surface_variant">#3A3A3C</color>
+
+    <!-- Light text on dark -->
+    <color name="on_surface">#F0EAE4</color>
+    <color name="on_surface_variant">#A09088</color>
+    <color name="outline">#807068</color>
+
+    <!-- Terracotta primary — slightly brighter for contrast on dark bg -->
+    <color name="primary">#E8936A</color>
+    <color name="primary_variant">#C27050</color>
+    <color name="primary_container">#5C2E18</color>
+    <color name="on_primary_container">#FFDBC8</color>
+
+    <!-- Secondary -->
+    <color name="secondary">#C09070</color>
+    <color name="secondary_container">#4A2E1E</color>
+
+    <!-- Error stays recognisable -->
+    <color name="error">#CF6679</color>
+</resources>

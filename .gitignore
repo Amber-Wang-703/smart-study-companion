@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Local configuration
+local.properties
+*.iml
+
+# Android Studio
+.idea/
+*.DS_Store
+
+# Keystore files
+*.jks
+*.keystore
+
+# Firebase config (contains credentials — do not commit)
+google-services.json
+
+# Claude Code
+.claude/

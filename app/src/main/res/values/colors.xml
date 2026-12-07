@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warm terracotta primary -->
+    <color name="primary">#C2714F</color>
+    <color name="primary_variant">#9E5138</color>
+    <color name="primary_container">#FFDBC8</color>
+    <color name="on_primary_container">#3A1505</color>
+
+    <!-- Warm brown secondary -->
+    <color name="secondary">#8B5E3C</color>
+    <color name="secondary_container">#FFDCC1</color>
+
+    <!-- Warm cream backgrounds -->
+    <color name="background">#FFF8F5</color>
+    <color name="surface">#FFF8F5</color>
+    <color name="surface_variant">#F5DDD6</color>
+
+    <!-- Warm text colors -->
+    <color name="on_surface">#2C1810</color>
+    <color name="on_surface_variant">#725B52</color>
+    <color name="outline">#A08070</color>
+
+    <color name="error">#BA1A1A</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
